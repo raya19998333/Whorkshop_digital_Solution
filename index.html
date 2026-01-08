@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>🌟 التحول الرقمي 🌟</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Starfield -->
+  <div class="stars" id="stars"></div>
+
+  <!-- Floating Orbs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <!-- Grid Pattern -->
+  <div class="grid-pattern"></div>
+  
+  <div class="container">
+    <div class="card">
+      <h1 class="title">🌟 التحول الرقمي 🌟</h1>
+
+      <div id="form-section">
+        <div class="input-group">
+          <label for="name">اسمك:</label>
+          <input type="text" id="name" placeholder="أدخل اسمك هنا" class="input-field">
+        </div>
+
+        <div class="input-group">
+          <label>اختر مسارك:</label>
+          <div class="radio-group">
+            <label class="radio-label">
+              <input type="radio" name="track" value="ai">
+              <span>🤖 الذكاء الاصطناعي وعلم البيانات</span>
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="track" value="web">
+              <span>💻 تطبيقات الويب</span>
+            </label>
+          </div>
+        </div>
+
+        <button id="submitBtn" class="btn btn-primary" disabled>احصل على رسالتك التحفيزية</button>
+      </div>
+
+      <div id="message-section" style="display:none;">
+        <div class="message-box">
+          <p id="motivationalMessage" class="message-text"></p>
+        </div>
+        <div class="button-group">
+          <button id="anotherBtn" class="btn btn-secondary">🔄 رسالة أخرى</button>
+          <button id="resetBtn" class="btn btn-outline">↩️ البداية</button>
+        </div>
+      </div>
+
+      <footer>
+        <h1>Developed by :</h1>
+        <div class="footer-content">
+            <div class="developers">
+                <div class="developer">
+                    <div class="dev-name">RAYA ALI AL AMRI</div>
+                    <p>Information Systems | Data Analysis Enthusiast | Full Stack Web Development</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/raya-al-amri" target="_blank" class="social-icon linkedin" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/raya19998333" target="_blank" class="social-icon github" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="developer">
+                    <div class="dev-name">FAIZA ALHANDALI</div>
+                    <p>Database Management | IT Teacher | Full Stack Web Development</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/faiza-alhandali-631207193/" target="_blank" class="social-icon linkedin" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/faiza-code" target="_blank" class="social-icon github" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Developed by RAYA & FAIZA</p>
+            </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
